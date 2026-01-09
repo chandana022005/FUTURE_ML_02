@@ -1,0 +1,102 @@
+text,category
+I can't log into my account. Password reset not working,account_access
+My credit card was charged twice for the same order,billing
+The app crashes every time I try to open it,bug_report
+How do I change my shipping address?,shipping
+I want to request a refund for my last purchase,refund
+When will you add dark mode to the app?,feature_request
+Great service! Very satisfied with my purchase,feedback
+My payment didn't go through but money was deducted,payment
+I think there's a security issue with my account,security
+Can you tell me more about your premium plan?,product_inquiry
+How long does shipping usually take?,shipping
+I need to cancel my subscription immediately,cancellation
+The website is very slow and keeps timing out,technical_issue
+I forgot my password and email recovery isn't working,password_reset
+Why was I charged for shipping when it said free delivery?,billing
+The product I received is damaged,refund
+Can I upgrade my plan without losing my data?,product_inquiry
+Is there a mobile app available?,general_question
+I love the new update! Much better now,feedback
+My account was hacked and unauthorized purchases were made,security
+How do I delete my account and all my data?,account_access
+The search function doesn't work properly,bug_report
+Can you add support for multiple languages?,feature_request
+I didn't receive my order confirmation email,shipping
+My invoice shows the wrong amount,billing
+The payment gateway keeps rejecting my card,payment
+How do I contact customer support by phone?,general_question
+I want to report a bug in the checkout process,bug_report
+Can I get a discount code for my next purchase?,product_inquiry
+The export feature is not working,technical_issue
+Someone tried to access my account from another country,security
+I need help setting up two-factor authentication,account_access
+Your app is amazing! Best purchase ever,feedback
+When will my refund be processed?,refund
+The tracking number you gave me doesn't work,shipping
+I was charged for a subscription I cancelled,billing
+Why do you need my phone number?,general_question
+Can you add a feature to schedule posts?,feature_request
+My password reset link expired,password_reset
+The app doesn't sync across my devices,technical_issue
+I accidentally made a duplicate payment,payment
+Is my credit card information stored securely?,security
+I can't update my profile picture,bug_report
+Do you ship internationally?,shipping
+I want to downgrade my subscription,cancellation
+The dashboard is loading very slowly,technical_issue
+Can I transfer my account to another email?,account_access
+Thank you for the quick resolution!,feedback
+I need a receipt for tax purposes,billing
+Why is there a hold on my payment?,payment
+My data seems to have been compromised,security
+How do I use the advanced search filters?,general_question
+I haven't received my refund yet,refund
+Can you add integration with other tools?,feature_request
+The mobile app keeps logging me out,bug_report
+I want to change my payment method,billing
+My package was delivered to the wrong address,shipping
+I can't reset my password - security questions not working,password_reset
+The system charged me in the wrong currency,payment
+Is there a student discount available?,product_inquiry
+I love the customer service! Very helpful,feedback
+My account is locked after too many login attempts,account_access
+Can you add a dark theme option?,feature_request
+The video upload feature is broken,technical_issue
+I need to cancel my order immediately,cancellation
+Why did my trial end earlier than expected?,billing
+I'm concerned about data privacy on your platform,security
+How do I enable notifications?,general_question
+The new update removed features I was using,feedback
+My refund was only partial - why?,refund
+Can I schedule future deliveries?,shipping
+Someone is using my account without permission,security
+I can't change my username,bug_report
+The discount code isn't being applied at checkout,billing
+How secure is your payment system?,payment
+I'd like to suggest an improvement to the UI,feature_request
+My order hasn't shipped yet and it's been a week,shipping
+I need help recovering my account,account_access
+Can I get an invoice emailed to me?,billing
+The search results are not relevant,bug_report
+I want to delete all my purchase history,account_access
+Why was my account suspended?,security
+The app is draining my phone battery,technical_issue
+Can I pause my subscription instead of cancelling?,cancellation
+I was charged twice - need immediate help,payment
+Thank you for the excellent support!,feedback
+How do I report fraudulent activity?,security
+The confirmation email never arrived,shipping
+I need to update my billing address,billing
+Can you add fingerprint authentication?,feature_request
+My payment was declined but I have sufficient funds,payment
+The website certificate appears to be invalid,security
+I want to change my subscription tier,product_inquiry
+The app interface is confusing,feedback
+How long before my refund appears in my account?,refund
+I can't access my account from mobile,account_access
+Why are there unexpected charges on my bill?,billing
+The download button doesn't work,bug_report
+Can I transfer my subscription to another person?,general_question
+I received the wrong item,shipping
+My account email needs to be updated urgently,account_access

@@ -1,0 +1,16 @@
+text,predicted_category,priority,confidence
+I can't log into my account. Password reset is not working.,password_reset,high,0.5796165439176678
+I was charged twice for my subscription this month.,billing,high,0.46205816555861107
+The app keeps crashing when I upload files.,technical_issue,medium,0.2074620898187298
+I need to cancel my account and get a refund.,cancellation,medium,0.3586296812337173
+Someone is accessing my account from an unknown location!,security,high,0.2736237096030549
+My order hasn't arrived in 2 weeks.,shipping,medium,0.4300377381457021
+What features are included in the enterprise plan?,product_inquiry,low,0.5649300088066475
+The export function is generating corrupt files.,technical_issue,medium,0.4806651888199559
+I forgot my username. How can I retrieve it?,account_access,high,0.2310111217439776
+Can you add support for dark mode?,feature_request,low,0.5300877535508242
+Great customer service! Very happy with the response time.,feedback,low,0.31077713512700095
+My payment was declined but my card is valid.,payment,high,0.7909199480457312
+I want to request a refund for the unused portion.,refund,medium,0.47521127451280504
+How do I reset my password?,password_reset,high,0.9221469953172571
+The dashboard is not loading any data.,technical_issue,medium,0.15323153563829067

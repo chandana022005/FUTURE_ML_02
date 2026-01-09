@@ -1,0 +1,991 @@
+text,category
+"Dear Support, I'm stuck on the login screen and can't proceed. Thank you.",account_access
+"Hello, The refund amount received is less than expected. Thank you.",refund
+Priority: Does the product support Basic functionality? Regards.,product_inquiry
+The new password I'm trying to set is not being accepted. Please help.,password_reset
+"ASAP - Hello, Can you help me set up automatic payments? Please resolve quickly. Thank you.",payment
+"Priority: Dear Support, Can I use the service in multiple countries?",general_question
+"ASAP - Dear Support, The password reset link has expired. Can you send a new one? Please help.",password_reset
+"ASAP - Hello, Unable to complete payment checkout process. Thank you.",payment
+Priority: There's an unexpected charge of $199.99 on my statement. Please help.,billing
+"Dear Support, Does the product support Premium functionality? This is very concerning. Thanks!",product_inquiry
+"ASAP - Hi, I requested a refund $99.99 days ago but haven't received it. Thank you.",refund
+"URGENT: Hello, My order hasn't arrived yet. It's been 15 days. Please resolve quickly. Please help.",shipping
+ASAP - I want to switch from credit card to PayPal payment. Please resolve quickly.,payment
+"URGENT: Hi, Why does the payment keep getting rejected?",payment
+"URGENT: Hello, Can you add export to PDF feature to the product? Thank you.",feature_request
+"ASAP - Dear Support, What happens to my data after cancellation? I'm frustrated. Thanks!",cancellation
+"URGENT: Hello, The customer service experience has been excellent. This is very concerning. Thank you.",feedback
+"ASAP - Dear Support, How can I protect myself after this security issue? Please resolve quickly. Regards.",data_breach
+"Hello, Why does the payment keep getting rejected? Please resolve quickly. Thanks!",payment
+"Hey, Can you cancel my subscription but not close the account? I'm frustrated. Please help.",cancellation
+URGENT: I'm unable to access my dashboard after logging in. This is very concerning. Thank you.,account_access
+"ASAP - Hi, Is there a comparison chart for your different plans? Please help.",product_inquiry
+"Hi, The website/app keeps crashing randomly. Please help.",technical_issue
+Priority: What are the features included in the Enterprise plan? Thank you.,product_inquiry
+"Dear Support, What are your business hours for support? Thank you.",general_question
+"Hello, I'm canceling due to product. Is there anything you can do?",cancellation
+"Priority: Hi, I have some suggestions to improve user experience. Please help.",feedback
+"Priority: Hey, Can you tell me more about the Premium product? Please help.",product_inquiry
+"URGENT: Hey, Can I upgrade to express shipping for my pending order? Regards.",shipping
+"Hello, I'm canceling due to item. Is there anything you can do? Please resolve quickly.",cancellation
+"ASAP - Hi, Overall happy but product could be better. Thank you.",feedback
+"ASAP - Hey, I'd like to cancel but keep my data for 17 days. Thank you.",cancellation
+"Priority: Dear Support, The application crashes when I try to export function.",bug_report
+"Hey, Error message appears when clicking on login page. Thank you.",bug_report
+"URGENT: Dear Support, The website/app keeps crashing randomly. Thanks!",technical_issue
+"Hello, Dashboard is not loading any data. Thank you.",technical_issue
+"Hello, I requested a refund $49.99 days ago but haven't received it. Thanks!",refund
+"Dear Support, How can I protect myself after this security issue? This is very concerning. Thanks!",data_breach
+Getting error code login page repeatedly. I'm frustrated. Please help.,bug_report
+"ASAP - Hello, Data is not saving properly in the login page section. Thank you.",bug_report
+"Hey, I need details about the extent of the data breach.",data_breach
+"URGENT: Dear Support, I was charged after canceling my subscription. Please resolve quickly. Regards.",billing
+"URGENT: Hey, My invoice shows incorrect charges for last month. Please help.",billing
+"Hello, Can you cancel my subscription but not close the account? I'm frustrated. Regards.",cancellation
+"URGENT: Hello, I was charged after canceling my subscription. Thanks!",billing
+"Priority: Dear Support, I'm concerned about data privacy and security.",security
+"ASAP - Hi, What's the difference between Enterprise and Premium plans? Please help.",product_inquiry
+"URGENT: Dear Support, Notification system is sending duplicate alerts.",bug_report
+"URGENT: Dear Support, Dashboard is not loading any data.",technical_issue
+"Dear Support, Reset password link redirects to wrong page. Thanks!",password_reset
+I need to change my security questions. Thanks!,security
+"Hey, I forgot my password and need to reset it. Thanks!",password_reset
+"Dear Support, Have you had any data breaches recently? Thank you.",data_breach
+ASAP - Is there a comparison chart for your different plans? Thank you.,product_inquiry
+URGENT: The delivery was marked as completed but I didn't receive it. Please help.,shipping
+URGENT: I want to know if my credit card information was exposed. Regards.,data_breach
+"Hey, Do you offer training sessions for new users? Thanks!",general_question
+"Priority: Hi, I canceled within the trial period. When will I get refunded? Please resolve quickly.",refund
+"Hello, I'm unable to access my dashboard after logging in. Regards.",account_access
+"ASAP - Hi, How do I get started with your service? I'm frustrated.",general_question
+"Hey, My order hasn't arrived yet. It's been 5 days. Thanks!",shipping
+"Hey, I forgot my password and need to reset it. Thanks!",password_reset
+"Priority: Hello, Overall happy but item could be better. Thank you.",feedback
+"Priority: Dear Support, I forgot my password and need to reset it. Please help.",password_reset
+"Priority: Hey, I requested a refund $29.99 days ago but haven't received it. I'm frustrated. Thank you.",refund
+Priority: I need a refund for the duplicate charge on my account.,billing
+"Hey, Great product but the item is confusing. Regards.",feedback
+"URGENT: Hi, I have some suggestions to improve user experience. Regards.",feedback
+I found a bug: dashboard is not working correctly. Thanks!,bug_report
+"Dear Support, My payment failed but I have sufficient funds. What happened? Please help.",payment
+"URGENT: Hello, Can I try the product before purchasing? Thanks!",product_inquiry
+Priority: My payment failed but I have sufficient funds. What happened? Thank you.,payment
+ASAP - What payment methods do you accept? Thank you.,general_question
+"ASAP - Hey, Can you expedite my shipping? I need it urgently.",shipping
+"URGENT: Hi, I requested a refund $199.99 days ago but haven't received it. This is very concerning. Thank you.",refund
+"Hey, I'm unable to access my dashboard after logging in. Regards.",account_access
+"ASAP - Hello, I'm canceling due to service. Is there anything you can do? This is very concerning. Thanks!",cancellation
+"Hello, I'd like to suggest a new feature: API access. Thanks!",feature_request
+"Hi, Account login page is not loading properly. I'm frustrated.",account_access
+"Hi, I need API access feature for my workflow. When will it be available? Thank you.",feature_request
+"URGENT: Dear Support, Reset password link redirects to wrong page. I'm frustrated.",password_reset
+"ASAP - Dear Support, Where is my package? Tracking number shows no updates. Please resolve quickly.",shipping
+"URGENT: Hi, There's an unexpected charge of $49.99 on my statement.",billing
+Could you integrate with export to PDF service? Thanks!,feature_request
+"URGENT: Hello, I think my account has been hacked. Please help immediately! Please help.",security
+"ASAP - Hey, I found a bug: login page is not working correctly. Thanks!",bug_report
+"URGENT: Hello, What happens to my data after cancellation? Regards.",cancellation
+"Hello, Is there a comparison chart for your different plans? Thank you.",product_inquiry
+"URGENT: Hey, I was charged incorrectly and need an immediate refund. Thanks!",refund
+"Priority: Hi, Can I use the service in multiple countries? Thanks!",general_question
+Account login page is not loading properly.,account_access
+"Dear Support, I received a notification about a data breach. Is my information safe? Thanks!",data_breach
+Refund policy says $199.99 days but it's been longer. Please help.,refund
+"URGENT: Hi, Getting 'server error' message frequently. Thank you.",technical_issue
+"Hey, How can I protect myself after this security issue?",data_breach
+"ASAP - Hi, How can I contact your sales team?",general_question
+"ASAP - Hello, I can't update my payment method in the account settings. Thanks!",payment
+Priority: Feature dashboard is broken in the latest update. Thank you.,bug_report
+Priority: How can I make my account more secure? Please help.,security
+"URGENT: Hey, What are your business hours for support? Please help.",general_question
+"Hi, Can you cancel my subscription but not close the account?",cancellation
+"Priority: Hello, I was charged incorrectly and need an immediate refund. Please help.",refund
+"Priority: Hey, Dashboard is not loading any data.",technical_issue
+"Priority: Hey, What's your data retention policy? Please resolve quickly. Thank you.",general_question
+"ASAP - Hello, I want to cancel my subscription immediately. Thanks!",cancellation
+Getting 'access denied' error when trying to log in.,account_access
+ASAP - I need details about the extent of the data breach. Please help.,data_breach
+"Hey, I didn't receive the verification code for password reset. Regards.",password_reset
+"URGENT: Dear Support, The delivery was marked as completed but I didn't receive it. This is very concerning.",shipping
+"URGENT: Hi, Can you tell me more about the Basic product? I'm frustrated. Please help.",product_inquiry
+"ASAP - Dear Support, Notification system is sending duplicate alerts. Regards.",bug_report
+"URGENT: Hello, I need to change my security questions. Thanks!",security
+"Hello, Is there a way to request priority development of API access? Thank you.",feature_request
+"Hi, Can I try the product before purchasing?",product_inquiry
+Priority: I received a notification about a data breach. Is my information safe? Thanks!,data_breach
+"Dear Support, What are the features included in the Enterprise plan? Regards.",product_inquiry
+"ASAP - Hello, Why was I billed $49.99 when my plan is only $199.99?",billing
+The recent changes to feature are not user-friendly. Regards.,feedback
+ASAP - I'm very satisfied with item. Keep it up! Thanks!,feedback
+"ASAP - Hey, The package was delivered to the wrong address.",shipping
+"ASAP - Hey, The payment gateway is showing an error. Thank you.",payment
+"URGENT: Hi, Why was I billed $99.99 when my plan is only $49.99? Thanks!",billing
+"Hello, I can't update my payment method in the account settings. Thanks!",payment
+"Priority: Hi, Can I cancel and get a pro-rated refund? Thank you.",cancellation
+"Dear Support, I was charged after canceling my subscription. Regards.",billing
+ASAP - Export function is generating corrupt files. Regards.,technical_issue
+"URGENT: Hello, I want to cancel the auto-renewal but keep current service. This is very concerning. Please help.",cancellation
+Priority: The upload feature button doesn't respond when clicked.,bug_report
+"URGENT: Dear Support, I'd like to suggest a new feature: 2FA. Thanks!",feature_request
+"ASAP - Hello, I want to know if my credit card information was exposed. Thank you.",data_breach
+"ASAP - Hello, Could you integrate with 2FA service? Please resolve quickly. Thank you.",feature_request
+"Priority: Hi, My username and password aren't being recognized. Regards.",account_access
+"Priority: Dear Support, Please add mobile app to the roadmap. Regards.",feature_request
+"URGENT: Hi, My account seems to be locked after multiple login attempts. Please help.",account_access
+"Priority: Hello, Need to know the status of my refund request #$99.99. Thanks!",refund
+"Priority: Hey, Error message appears when clicking on upload feature. Thanks!",bug_report
+"URGENT: Dear Support, I can't reset my password - the link doesn't work.",password_reset
+"ASAP - Dear Support, I have some suggestions to improve user experience. Please help.",feedback
+"Hey, I love the new feature update! Great work! Thank you.",feedback
+"Hello, I need details about the extent of the data breach. Please help.",data_breach
+ASAP - I can't reset my password - the link doesn't work.,password_reset
+ASAP - Password reset email is not arriving in my inbox.,password_reset
+"URGENT: Hello, Can you explain the $49.99 charge on my account? Regards.",billing
+"Hello, I need details about the extent of the data breach. Please help.",data_breach
+URGENT: I need to change my shipping address before delivery. Regards.,shipping
+URGENT: Fantastic support from your team. Thank you!,feedback
+"URGENT: Dear Support, Getting 'server error' message frequently. Please help.",technical_issue
+URGENT: What are your business hours for support? Thank you.,general_question
+"URGENT: Hey, I think my account has been hacked. Please help immediately! Please help.",security
+"Hey, The new password I'm trying to set is not being accepted. I'm frustrated. Please help.",password_reset
+"URGENT: Hello, The recent changes to feature are not user-friendly. I'm frustrated. Regards.",feedback
+"Hello, Account login page is not loading properly. Please resolve quickly. Thank you.",account_access
+"Priority: Hello, I'm stuck on the login screen and can't proceed.",account_access
+URGENT: The new password I'm trying to set is not being accepted. Please help.,password_reset
+"ASAP - Dear Support, Getting 'access denied' error when trying to log in. Thank you.",account_access
+"ASAP - Dear Support, My payment went through but service is still suspended. Please help.",payment
+"ASAP - Hi, I have some suggestions to improve user experience. Thanks!",feedback
+"Hey, I'm interested in the enterprise version. What's included? Thanks!",product_inquiry
+"Dear Support, Reset password link redirects to wrong page. I'm frustrated. Thank you.",password_reset
+"Priority: Hi, I can't log into my account. It says invalid credentials. Regards.",account_access
+"URGENT: Hello, Many users want export to PDF - please consider adding it. Regards.",feature_request
+"Hello, I forgot my password and need to reset it. Please help.",password_reset
+"ASAP - Dear Support, Can you confirm if my data was compromised in the recent breach? Regards.",data_breach
+"Hello, Export function is generating corrupt files. Thank you.",technical_issue
+"URGENT: Dear Support, How do I cancel my account and delete all data? Please resolve quickly. Please help.",cancellation
+URGENT: The refund amount received is less than expected.,refund
+"Dear Support, Tracking information hasn't updated in 24 days. Please help.",shipping
+"Hello, There are login attempts from Russia that aren't me. Thank you.",security
+"Hello, How long does a refund take to process? Thanks!",refund
+"Hey, Tracking information hasn't updated in 15 days. Regards.",shipping
+"Hey, Integration with export function is not working. Regards.",technical_issue
+"Priority: Hey, I want to cancel my subscription immediately.",cancellation
+"ASAP - Hi, I want to cancel my subscription immediately. Thanks!",cancellation
+"URGENT: Hi, Do you offer training sessions for new users?",general_question
+"Priority: Hello, Do you offer customer support in service? Please help.",general_question
+"Priority: Dear Support, Is there a comparison chart for your different plans? Thank you.",product_inquiry
+URGENT: Could you integrate with API access service? Please resolve quickly. Please help.,feature_request
+"Priority: Hi, Overall happy but feature could be better. Please resolve quickly. Thank you.",feedback
+Could you integrate with 2FA service? I'm frustrated. Thank you.,feature_request
+"Hey, I can't update my payment method in the account settings. Thanks!",payment
+"Hey, Can you explain the $29.99 charge on my account? Regards.",billing
+"ASAP - Hey, I have some suggestions to improve user experience. Thank you.",feedback
+"Priority: Dear Support, Great product but the service is confusing. Regards.",feedback
+"ASAP - Hello, Does the product support Enterprise functionality? I'm frustrated. Please help.",product_inquiry
+"Priority: Hello, How much notice is required to cancel my plan? Thanks!",cancellation
+"Hello, I received a suspicious email claiming to be from your company. This is very concerning.",security
+"ASAP - Dear Support, How can I contact your sales team? Please help.",general_question
+"URGENT: Hi, What are the features included in the Enterprise plan? Thank you.",product_inquiry
+"Hey, My order hasn't arrived yet. It's been 12 days. Thanks!",shipping
+"Priority: Hi, The billing amount doesn't match what was quoted. I'm frustrated. Thank you.",billing
+URGENT: I want to review my account's recent activity log. Thank you.,security
+"Priority: Hello, The application crashes when I try to upload feature. Regards.",bug_report
+"Priority: Hi, I want to cancel my subscription immediately. Please help.",cancellation
+"Dear Support, Can I upgrade to express shipping for my pending order? Thank you.",shipping
+"Priority: Hello, Export function is generating corrupt files.",technical_issue
+"ASAP - Hey, The password reset link has expired. Can you send a new one? This is very concerning. Thanks!",password_reset
+"Priority: Dear Support, Please add 2FA to the roadmap. Thank you.",feature_request
+"URGENT: Hello, Getting 'access denied' error when trying to log in. Please help.",account_access
+"Hello, I want to cancel my subscription immediately. Regards.",cancellation
+"ASAP - Hello, I forgot my username. How can I retrieve it? Thank you.",account_access
+"ASAP - Dear Support, The new password I'm trying to set is not being accepted. Please help.",password_reset
+"Hey, Can you explain the $199.99 charge on my account? This is very concerning. Please help.",billing
+URGENT: API connection keeps timing out. Please help.,technical_issue
+URGENT: I'm stuck on the login screen and can't proceed.,account_access
+URGENT: The product would be better with export to PDF capability. This is very concerning. Please help.,feature_request
+"URGENT: Hello, What steps are you taking to protect user data? Thank you.",data_breach
+Priority: I'm very satisfied with product. Keep it up! Thank you.,feedback
+"URGENT: Hi, What's your data retention policy?",general_question
+"ASAP - Hi, How long does a refund take to process? Regards.",refund
+"Hi, I need details about the extent of the data breach. Thank you.",data_breach
+"Dear Support, Account login page is not loading properly.",account_access
+"URGENT: Hi, Export function is generating corrupt files. This is very concerning. Thank you.",technical_issue
+"Hi, I was charged after canceling my subscription. Regards.",billing
+"Priority: Hello, I need clarification on the charges on my latest bill. This is very concerning. Thanks!",billing
+"Hello, I'd like to cancel but keep my data for 3 days. Please resolve quickly. Please help.",cancellation
+"URGENT: Hi, I'm concerned about data privacy and security. Regards.",security
+"URGENT: Dear Support, The new password I'm trying to set is not being accepted. Thank you.",password_reset
+Priority: The product would be better with mobile app capability. Please resolve quickly. Please help.,feature_request
+Priority: I want to know if my credit card information was exposed.,data_breach
+"ASAP - Hey, I didn't receive the verification code for password reset. Please help.",password_reset
+Priority: The interface is freezing when I settings.,bug_report
+"ASAP - Hello, Password reset page is showing an error message. Please resolve quickly.",password_reset
+"ASAP - Hey, I want to switch from credit card to PayPal payment. I'm frustrated. Regards.",payment
+"Hey, I didn't receive the verification code for password reset. Please resolve quickly. Thank you.",password_reset
+"Priority: Hey, Why does the payment keep getting rejected? Please help.",payment
+ASAP - I can't update my payment method in the account settings.,payment
+URGENT: My package arrived damaged. What should I do? Thank you.,shipping
+"URGENT: Hi, I want to switch from credit card to PayPal payment. Please help.",payment
+"Priority: Hello, Data is not saving properly in the upload feature section. Please resolve quickly. Thanks!",bug_report
+"ASAP - Hello, It would be great if you could implement export to PDF. Regards.",feature_request
+URGENT: Do you offer customer support in item? I'm frustrated. Thank you.,general_question
+I'm very satisfied with product. Keep it up! This is very concerning. Thank you.,feedback
+"URGENT: Hello, Password reset page is showing an error message. Please help.",password_reset
+"ASAP - Dear Support, I'm having technical difficulties with login page. Thank you.",technical_issue
+"ASAP - Hey, Can I get a partial refund for the unused portion? Regards.",refund
+"ASAP - Hey, I need clarification on the charges on my latest bill. This is very concerning. Thank you.",billing
+Priority: Unable to complete payment checkout process. Thanks!,payment
+"URGENT: Hey, Overall happy but service could be better. Please help.",feedback
+"Priority: Dear Support, Can I try the product before purchasing? Thanks!",product_inquiry
+Priority: I'm very satisfied with feature. Keep it up! Thanks!,feedback
+"ASAP - Hey, I'm stuck on the login screen and can't proceed. Thank you.",account_access
+Priority: I can't reset my password - the link doesn't work. Please resolve quickly. Thanks!,password_reset
+"ASAP - Hi, There's an unexpected charge of $49.99 on my statement. Please resolve quickly.",billing
+"URGENT: Hello, I was charged twice for my subscription this month. Can you help? Please help.",billing
+URGENT: What are the features included in the Pro plan? This is very concerning. Thanks!,product_inquiry
+"ASAP - Hi, The password reset link has expired. Can you send a new one? Thanks!",password_reset
+"URGENT: Dear Support, Overall happy but item could be better. This is very concerning. Please help.",feedback
+ASAP - Do you have a referral program? I'm frustrated. Please help.,general_question
+"URGENT: Hey, Tracking information hasn't updated in 28 days.",shipping
+"ASAP - Hello, I want to switch from credit card to PayPal payment. Please resolve quickly. Thanks!",payment
+"URGENT: Dear Support, Have you had any data breaches recently? I'm frustrated. Please help.",data_breach
+"Priority: Hello, Account login page is not loading properly. Please help.",account_access
+"URGENT: Hello, Password reset page is showing an error message. Thanks!",password_reset
+"Hi, Feature dashboard is broken in the latest update. Thank you.",bug_report
+"ASAP - Hello, I want to know if my credit card information was exposed. Please help.",data_breach
+"Priority: Hi, How can I contact your sales team? This is very concerning. Regards.",general_question
+"ASAP - Hi, I requested a refund $29.99 days ago but haven't received it. Thank you.",refund
+"ASAP - Dear Support, I have some suggestions to improve user experience. Regards.",feedback
+"URGENT: Hi, The website/app keeps crashing randomly. Thank you.",technical_issue
+"ASAP - Hey, Do you offer customer support in service? I'm frustrated. Regards.",general_question
+"Dear Support, Export function is generating corrupt files. Please resolve quickly. Regards.",technical_issue
+"Hey, Need to know the status of my refund request #$99.99.",refund
+"URGENT: Hey, Can I try the product before purchasing? I'm frustrated.",product_inquiry
+"URGENT: Hey, Need to change my payment card before the next billing cycle. Thanks!",payment
+I canceled within the trial period. When will I get refunded?,refund
+"Priority: Dear Support, I can't log into my account. It says invalid credentials. Please help.",account_access
+"URGENT: Hey, I was charged incorrectly and need an immediate refund. Thanks!",refund
+"URGENT: Hi, There's an unexpected charge of $29.99 on my statement. Thanks!",billing
+"Priority: Dear Support, Can you verify if my account information has been compromised? Please help.",security
+"Priority: Hi, The application crashes when I try to export function.",bug_report
+"Hey, My payment failed but I have sufficient funds. What happened? Please help.",payment
+"Dear Support, I want a refund for my last purchase. Not satisfied with service. Regards.",refund
+"URGENT: Dear Support, I'm having technical difficulties with settings.",technical_issue
+"URGENT: Hi, Was my account affected by the security incident?",data_breach
+"URGENT: Hi, I forgot my username. How can I retrieve it? Thank you.",account_access
+"URGENT: Hello, I received a notification about a data breach. Is my information safe?",data_breach
+Priority: Login button is not working on the website.,account_access
+"URGENT: Hello, Integration with dashboard is not working.",technical_issue
+"Priority: Hey, The application crashes when I try to login page. This is very concerning. Please help.",bug_report
+"Hello, I'm experiencing a glitch with export function functionality. Please help.",bug_report
+"URGENT: Hey, I'm unable to access my dashboard after logging in. I'm frustrated. Regards.",account_access
+"Priority: Hey, Please add mobile app to the roadmap. Please help.",feature_request
+"ASAP - Hello, Is there a way to request priority development of dark mode? Thank you.",feature_request
+"ASAP - Hey, I'd like to cancel but keep my data for 29 days. Thanks!",cancellation
+"URGENT: Hello, I'm concerned about my personal information after reading about service. Thanks!",data_breach
+"Priority: Hello, What integrations are available with Premium?",product_inquiry
+"URGENT: Hey, I was charged incorrectly and need an immediate refund. Regards.",refund
+"Hi, My order hasn't arrived yet. It's been 4 days. This is very concerning. Thanks!",shipping
+ASAP - Need help changing my password for security reasons. Thanks!,password_reset
+"ASAP - Hey, Need to know the status of my refund request #$199.99. Please resolve quickly.",refund
+Can you explain the $199.99 charge on my account? Regards.,billing
+"URGENT: Hi, How can I make my account more secure?",security
+"URGENT: Hey, Do you offer customer support in product? Regards.",general_question
+"ASAP - Dear Support, My order hasn't arrived yet. It's been 9 days. Thanks!",shipping
+"Hi, Mobile app is not syncing with web version. This is very concerning. Thank you.",technical_issue
+"Dear Support, How can I protect myself after this security issue? I'm frustrated. Please help.",data_breach
+"ASAP - Hello, How do I cancel my account and delete all data?",cancellation
+"Hi, The login page button doesn't respond when clicked. I'm frustrated. Regards.",bug_report
+"Hello, How can I protect myself after this security issue? Regards.",data_breach
+"Priority: Hello, What are your business hours for support? Thanks!",general_question
+"ASAP - Dear Support, I received a notification about a data breach. Is my information safe?",data_breach
+"ASAP - Dear Support, The package was delivered to the wrong address. Regards.",shipping
+"Priority: Hi, I'm interested in the enterprise version. What's included? Please help.",product_inquiry
+"URGENT: Hi, Is there a way to request priority development of 2FA? Regards.",feature_request
+"ASAP - Hi, Could you integrate with mobile app service? Thank you.",feature_request
+"Priority: Dear Support, Can you expedite my shipping? I need it urgently.",shipping
+Priority: Fantastic support from your team. Thank you! Please resolve quickly. Thanks!,feedback
+ASAP - Getting 'access denied' error when trying to log in.,account_access
+"URGENT: Hello, I want to cancel my subscription immediately. Thanks!",cancellation
+"Hello, Slow performance when using export function feature. I'm frustrated. Regards.",technical_issue
+"URGENT: Dear Support, My account seems to be locked after multiple login attempts. Please help.",account_access
+"Priority: Hi, My payment went through but service is still suspended. This is very concerning. Regards.",payment
+"ASAP - Dear Support, I'm concerned about data privacy and security.",security
+"ASAP - Hey, I forgot my password and need to reset it. Thanks!",password_reset
+ASAP - I'm having technical difficulties with dashboard. Regards.,technical_issue
+"Hi, Can you tell me more about the Pro product? This is very concerning. Please help.",product_inquiry
+"Hi, Can I get a full refund? The product doesn't meet expectations. Regards.",refund
+Getting error code upload feature repeatedly.,bug_report
+"ASAP - Hi, I didn't receive the verification code for password reset. Thank you.",password_reset
+"Hey, There are login attempts from Unknown Location that aren't me.",security
+ASAP - I need details about the extent of the data breach. I'm frustrated.,data_breach
+URGENT: How do I reset my password without access to email?,password_reset
+"Hey, Getting error code dashboard repeatedly. Thank you.",bug_report
+The delivery was marked as completed but I didn't receive it. Please help.,shipping
+"URGENT: Hi, I need clarification on the charges on my latest bill. Please help.",billing
+"URGENT: Hey, How do I reset my password without access to email? Thank you.",password_reset
+"ASAP - Hi, How can I protect myself after this security issue? Thanks!",data_breach
+"ASAP - Dear Support, How do I get started with your service? I'm frustrated. Please help.",general_question
+"URGENT: Hello, Can I get a partial refund for the unused portion? This is very concerning. Thanks!",refund
+"Priority: Dear Support, What's your data retention policy? Please help.",general_question
+"ASAP - Hello, Do you offer educational discounts for students? Thank you.",product_inquiry
+"Hey, I requested a refund $29.99 days ago but haven't received it. Regards.",refund
+"URGENT: Dear Support, I'm concerned about data privacy and security. Please help.",security
+"URGENT: Hey, My payment went through but service is still suspended.",payment
+The interface is freezing when I export function. Please help.,bug_report
+"ASAP - Hello, I received the wrong item in my shipment. Regards.",shipping
+Priority: I love the new service update! Great work! Regards.,feedback
+"Hey, Can you help me set up automatic payments?",payment
+"ASAP - Hello, I received a notification about a data breach. Is my information safe? Regards.",data_breach
+"ASAP - Hello, How can I make my account more secure? Please resolve quickly.",security
+"Hello, Reset password link redirects to wrong page. Please resolve quickly. Thank you.",password_reset
+"Priority: Dear Support, I appreciate the quick response to my previous issue. Thank you.",feedback
+Priority: Can you help me set up automatic payments? Please resolve quickly.,payment
+"ASAP - Hey, Password reset email is not arriving in my inbox.",password_reset
+"Hello, Can you help me set up automatic payments? Regards.",payment
+"Priority: Hey, I didn't receive the verification code for password reset. I'm frustrated. Please help.",password_reset
+I received the wrong item in my shipment. Thank you.,shipping
+"URGENT: Dear Support, The password reset link has expired. Can you send a new one?",password_reset
+"Dear Support, How can I make my account more secure? This is very concerning. Thank you.",security
+"Priority: Hi, The package was delivered to the wrong address.",shipping
+"Hi, Can I use the service in multiple countries? Thanks!",general_question
+"Priority: Hello, Can you verify if my account information has been compromised? I'm frustrated. Regards.",security
+"URGENT: Hi, I need to change my shipping address before delivery. Thanks!",shipping
+"Dear Support, How can I make my account more secure? This is very concerning. Please help.",security
+"ASAP - Hello, My invoice shows incorrect charges for last month. Thanks!",billing
+URGENT: How can I contact your sales team? Please help.,general_question
+"Dear Support, I'm concerned about data privacy and security. Thanks!",security
+"Hello, Can I get a full refund? The product doesn't meet expectations. Regards.",refund
+"Priority: Dear Support, I'm switching to a competitor. Please cancel my account.",cancellation
+"ASAP - Hello, I think my account has been hacked. Please help immediately! Regards.",security
+"Hey, What's the difference between Premium and Basic plans? Please help.",product_inquiry
+"URGENT: Dear Support, I think my account has been hacked. Please help immediately! This is very concerning. Thanks!",security
+"URGENT: Dear Support, I need to change my security questions. Thanks!",security
+"URGENT: Hello, Can you explain the $49.99 charge on my account? Thanks!",billing
+"ASAP - Hey, Getting error code settings repeatedly. Please help.",bug_report
+Can you tell me more about the Pro product? Thanks!,product_inquiry
+"URGENT: Hey, Need to change my payment card before the next billing cycle. Please help.",payment
+"Priority: Hello, I can't upload files - getting error message. Please help.",technical_issue
+"URGENT: Hey, Could you integrate with API access service? Thanks!",feature_request
+ASAP - Account login page is not loading properly. Thank you.,account_access
+Priority: Can you enable two-factor authentication on my account?,security
+"Dear Support, How much notice is required to cancel my plan?",cancellation
+"Dear Support, I'm unable to access my dashboard after logging in. Regards.",account_access
+My username and password aren't being recognized. Regards.,account_access
+Priority: Can you tell me more about the Basic product? Thank you.,product_inquiry
+"URGENT: Hello, Do you have a referral program? I'm frustrated.",general_question
+ASAP - I want to review my account's recent activity log. Please resolve quickly. Regards.,security
+"Hi, How can I protect myself after this security issue? This is very concerning. Thank you.",data_breach
+"ASAP - Hey, My package arrived damaged. What should I do? I'm frustrated. Thank you.",shipping
+"Dear Support, I'm concerned about data privacy and security. Regards.",security
+"ASAP - Hi, Why was I billed $99.99 when my plan is only $99.99? Regards.",billing
+ASAP - Feature upload feature is broken in the latest update. Thanks!,bug_report
+"Hey, Need to change my payment card before the next billing cycle. Thank you.",payment
+Priority: Can I use the service in multiple countries? Regards.,general_question
+"Priority: Dear Support, I need a refund for the duplicate charge on my account. Regards.",billing
+"ASAP - Dear Support, The delivery was marked as completed but I didn't receive it. Regards.",shipping
+"ASAP - Hello, Can you expedite my shipping? I need it urgently. Please help.",shipping
+"Priority: Dear Support, What payment methods do you accept? Please help.",general_question
+"Dear Support, The product would be better with mobile app capability.",feature_request
+"URGENT: Hello, There's an unexpected charge of $199.99 on my statement. Please help.",billing
+"Priority: Hi, How do I get started with your service? I'm frustrated.",general_question
+"ASAP - Hi, Is there a mobile app version available? Please help.",product_inquiry
+"URGENT: Dear Support, I found a bug: dashboard is not working correctly. Please help.",bug_report
+"Dear Support, I'm having technical difficulties with settings. Thank you.",technical_issue
+"URGENT: Hey, The customer service experience has been excellent. Please help.",feedback
+"ASAP - Hey, Refund policy says $99.99 days but it's been longer.",refund
+"URGENT: Dear Support, Why was I billed $29.99 when my plan is only $99.99? This is very concerning. Thank you.",billing
+"ASAP - Hello, Can you tell me more about the Basic product? I'm frustrated. Please help.",product_inquiry
+"URGENT: Hi, Do you have a referral program? Regards.",general_question
+"Priority: Dear Support, Great product but the item is confusing. I'm frustrated. Thanks!",feedback
+"URGENT: Hello, Getting 'server error' message frequently. Thanks!",technical_issue
+"URGENT: Dear Support, The new password I'm trying to set is not being accepted. Please help.",password_reset
+"URGENT: Dear Support, What are your business hours for support? I'm frustrated. Please help.",general_question
+"URGENT: Hello, I can't upload files - getting error message. This is very concerning. Please help.",technical_issue
+"Hi, I love the new product update! Great work! This is very concerning. Thanks!",feedback
+ASAP - Is there documentation or user guides available? This is very concerning. Please help.,general_question
+Priority: What integrations are available with Basic? Thank you.,product_inquiry
+I want to know if my credit card information was exposed.,data_breach
+"ASAP - Dear Support, I was charged after canceling my subscription. Regards.",billing
+"Hey, I'm very satisfied with product. Keep it up! Thanks!",feedback
+Priority: I'm switching to a competitor. Please cancel my account.,cancellation
+"Priority: Hey, Overall happy but item could be better. Please help.",feedback
+"URGENT: Hi, I want to cancel my subscription immediately. Thank you.",cancellation
+"ASAP - Hello, Refund policy says $49.99 days but it's been longer. Thank you.",refund
+ASAP - Why does the payment keep getting rejected? Please help.,payment
+"Dear Support, There's an unexpected charge of $29.99 on my statement. Thank you.",billing
+"URGENT: Hello, The delivery was marked as completed but I didn't receive it. I'm frustrated. Regards.",shipping
+"ASAP - Hi, I didn't receive the verification code for password reset. I'm frustrated. Thanks!",password_reset
+Need help changing my password for security reasons. Thanks!,password_reset
+"URGENT: Hello, I requested a refund $49.99 days ago but haven't received it. Regards.",refund
+"Priority: Hi, Can I get a full refund? The product doesn't meet expectations.",refund
+"ASAP - Hey, Can I try the product before purchasing? Thank you.",product_inquiry
+"Dear Support, Password reset page is showing an error message. Thanks!",password_reset
+"Hello, My invoice shows incorrect charges for last month. Thank you.",billing
+"Hello, How can I make my account more secure?",security
+Priority: I want a refund for my last purchase. Not satisfied with service. Please help.,refund
+"Hey, Can you tell me more about the Premium product? Regards.",product_inquiry
+ASAP - Many users want export to PDF - please consider adding it. I'm frustrated. Thanks!,feature_request
+"Hi, Account login page is not loading properly. I'm frustrated. Thanks!",account_access
+"Priority: Hi, Is there documentation or user guides available? Thank you.",general_question
+Priority: Integration with settings is not working. Please resolve quickly. Thank you.,technical_issue
+"URGENT: Hey, What are the features included in the Premium plan? This is very concerning. Regards.",product_inquiry
+Priority: Can you tell me more about the Premium product? I'm frustrated. Please help.,product_inquiry
+"URGENT: Hello, Do you offer training sessions for new users?",general_question
+"ASAP - Hello, The interface is freezing when I upload feature. Regards.",bug_report
+"ASAP - Hey, Can you enable two-factor authentication on my account?",security
+Priority: Slow performance when using settings feature. Regards.,technical_issue
+"ASAP - Dear Support, Error message appears when clicking on dashboard. Thanks!",bug_report
+"Dear Support, What's your data retention policy? Thanks!",general_question
+"ASAP - Dear Support, What's the difference between Premium and Premium plans? This is very concerning. Regards.",product_inquiry
+Priority: Do you offer customer support in product? Thanks!,general_question
+"Priority: Hello, There are login attempts from New York that aren't me. Thank you.",security
+ASAP - Getting 'access denied' error when trying to log in. Thank you.,account_access
+"ASAP - Hello, The application crashes when I try to login page. Thanks!",bug_report
+"URGENT: Dear Support, Was my account affected by the security incident? Thanks!",data_breach
+"Priority: Hi, The website/app keeps crashing randomly. Please resolve quickly.",technical_issue
+"Priority: Hey, I requested a refund $29.99 days ago but haven't received it. Thanks!",refund
+ASAP - Tracking information hasn't updated in 19 days. Thanks!,shipping
+"ASAP - Dear Support, Why does the payment keep getting rejected? Please help.",payment
+"Dear Support, The payment gateway is showing an error. Regards.",payment
+"URGENT: Hi, Getting error code login page repeatedly. Thanks!",bug_report
+"Priority: Dear Support, Great product but the item is confusing. Please resolve quickly. Regards.",feedback
+"Priority: Hey, Can I get a partial refund for the unused portion? Please help.",refund
+"URGENT: Hello, Why does the payment keep getting rejected? Please help.",payment
+"URGENT: Hey, Unable to complete payment checkout process. Regards.",payment
+"Priority: Hi, My order hasn't arrived yet. It's been 20 days. Thank you.",shipping
+"ASAP - Dear Support, Many users want 2FA - please consider adding it. I'm frustrated. Regards.",feature_request
+"ASAP - Hey, I received the wrong item in my shipment. Thanks!",shipping
+"Hello, Can you help me set up automatic payments? Regards.",payment
+"Priority: Dear Support, Can you confirm if my data was compromised in the recent breach? Thank you.",data_breach
+Need to change my payment card before the next billing cycle. Please resolve quickly.,payment
+How long does a refund take to process?,refund
+"Priority: Hi, Can you confirm if my data was compromised in the recent breach? Please help.",data_breach
+URGENT: Fantastic support from your team. Thank you! Regards.,feedback
+URGENT: The service feature needs improvement. Here's why... Regards.,feedback
+ASAP - Error message appears when clicking on export function. Thanks!,bug_report
+ASAP - What's your data retention policy?,general_question
+URGENT: Error message appears when clicking on login page. Regards.,bug_report
+"Hey, My payment went through but service is still suspended. Thank you.",payment
+"ASAP - Dear Support, My invoice shows incorrect charges for last month. Please help.",billing
+"Priority: Hey, Where is my package? Tracking number shows no updates. Please help.",shipping
+"ASAP - Hello, Do you offer training sessions for new users? Thank you.",general_question
+URGENT: My credit card was charged but I don't see the service activated. Please resolve quickly.,billing
+"Dear Support, There's an unexpected charge of $29.99 on my statement. Thank you.",billing
+"Dear Support, Password reset page is showing an error message. Regards.",password_reset
+"ASAP - Dear Support, Can you verify if my account information has been compromised? This is very concerning. Thanks!",security
+"ASAP - Dear Support, Is there a way to request priority development of API access? Please resolve quickly. Regards.",feature_request
+"URGENT: Dear Support, Fantastic support from your team. Thank you! I'm frustrated. Please help.",feedback
+"Dear Support, How do I get started with your service?",general_question
+URGENT: Many users want mobile app - please consider adding it. Regards.,feature_request
+"Priority: Hello, My payment failed but I have sufficient funds. What happened?",payment
+"URGENT: Hey, Can I upgrade to express shipping for my pending order?",shipping
+ASAP - I received a suspicious email claiming to be from your company. Thank you.,security
+"ASAP - Dear Support, The package was delivered to the wrong address. Regards.",shipping
+"URGENT: Dear Support, Where is my package? Tracking number shows no updates. Please resolve quickly. Regards.",shipping
+"URGENT: Dear Support, Please add dark mode to the roadmap. Thank you.",feature_request
+"Hello, I'm very satisfied with item. Keep it up! Regards.",feedback
+"URGENT: Dear Support, The application crashes when I try to dashboard. Please help.",bug_report
+"URGENT: Dear Support, There are login attempts from Unknown Location that aren't me. Regards.",security
+"ASAP - Hi, I want a refund for my last purchase. Not satisfied with service. Thanks!",refund
+"ASAP - Hi, Integration with settings is not working. This is very concerning.",technical_issue
+"Dear Support, I'm canceling due to product. Is there anything you can do?",cancellation
+"URGENT: Hello, Was my account affected by the security incident? Regards.",data_breach
+"ASAP - Hello, The website/app keeps crashing randomly. Regards.",technical_issue
+URGENT: The refund amount received is less than expected. Thank you.,refund
+"Priority: Hi, Was my account affected by the security incident? Thank you.",data_breach
+"ASAP - Hello, Can you cancel my subscription but not close the account? Thank you.",cancellation
+Priority: I'm unable to access my dashboard after logging in.,account_access
+"URGENT: Hey, What's your data retention policy? Please help.",general_question
+"ASAP - Hello, I want a refund for my last purchase. Not satisfied with service. I'm frustrated. Please help.",refund
+Slow performance when using dashboard feature. Please help.,technical_issue
+"Hey, I was charged twice for my subscription this month. Can you help? Thank you.",billing
+"Hey, My credit card was charged but I don't see the service activated. I'm frustrated. Thanks!",billing
+"Dear Support, I have some suggestions to improve user experience. I'm frustrated. Thank you.",feedback
+"URGENT: Hello, I didn't receive the verification code for password reset. This is very concerning. Thank you.",password_reset
+"ASAP - Hi, Can I cancel and get a pro-rated refund?",cancellation
+"Priority: Hi, I can't log into my account. It says invalid credentials. Thanks!",account_access
+"Priority: Dear Support, How do I get started with your service?",general_question
+"Hey, I'd like to cancel but keep my data for 19 days. Thanks!",cancellation
+"Hi, Great product but the feature is confusing. This is very concerning. Please help.",feedback
+"ASAP - Hello, My username and password aren't being recognized. Thanks!",account_access
+"Priority: Dear Support, I canceled within the trial period. When will I get refunded? Thanks!",refund
+"ASAP - Hello, Can't access account from my mobile device. I'm frustrated. Thanks!",account_access
+"ASAP - Dear Support, I want to review my account's recent activity log. Please help.",security
+"ASAP - Dear Support, I need details about the extent of the data breach. Thank you.",data_breach
+"Hello, The billing amount doesn't match what was quoted. This is very concerning. Regards.",billing
+"URGENT: Hello, Can I get a full refund? The product doesn't meet expectations. Thanks!",refund
+"URGENT: Hello, Was my account affected by the security incident? This is very concerning. Please help.",data_breach
+"Priority: Hello, Please add mobile app to the roadmap. Please help.",feature_request
+"Priority: Dear Support, The refund amount received is less than expected.",refund
+"Hello, Can I upgrade to express shipping for my pending order? Please help.",shipping
+"Hello, What are your business hours for support? Please resolve quickly. Thank you.",general_question
+"ASAP - Hi, I need 2FA feature for my workflow. When will it be available? Regards.",feature_request
+"URGENT: Hello, Can't access account from my mobile device. This is very concerning. Thank you.",account_access
+"Priority: Hey, Data is not saving properly in the settings section. Please resolve quickly. Regards.",bug_report
+"URGENT: Hello, I can't update my payment method in the account settings. Thank you.",payment
+"URGENT: Hello, Can I use the service in multiple countries? This is very concerning. Please help.",general_question
+Priority: Unable to complete payment checkout process. Please resolve quickly. Please help.,payment
+"Dear Support, I'm experiencing a glitch with dashboard functionality.",bug_report
+"ASAP - Hello, I can't reset my password - the link doesn't work. Regards.",password_reset
+URGENT: Is there a plan to add dark mode functionality? Thanks!,feature_request
+"Hi, Where is my package? Tracking number shows no updates. Thank you.",shipping
+"Priority: Hi, I'm concerned about data privacy and security.",security
+"Hi, Unable to complete payment checkout process. Please help.",payment
+"ASAP - Hi, I have some suggestions to improve user experience. Thank you.",feedback
+"ASAP - Hey, My package arrived damaged. What should I do? Regards.",shipping
+"URGENT: Hello, Can you enable two-factor authentication on my account? Thank you.",security
+"ASAP - Hi, The password reset link has expired. Can you send a new one? This is very concerning. Please help.",password_reset
+"ASAP - Dear Support, My account seems to be locked after multiple login attempts. Please help.",account_access
+"Hi, Does the product support Enterprise functionality? Please resolve quickly. Thank you.",product_inquiry
+Need to change my payment card before the next billing cycle.,payment
+"Priority: Dear Support, It would be great if you could implement dark mode. Please help.",feature_request
+URGENT: Do you offer educational discounts for students? Thank you.,product_inquiry
+"Priority: Hello, Do you offer customer support in service? I'm frustrated. Regards.",general_question
+"URGENT: Hey, Is there documentation or user guides available? Regards.",general_question
+"Hello, My payment failed but I have sufficient funds. What happened?",payment
+"Priority: Dear Support, Why does the payment keep getting rejected? Thanks!",payment
+"URGENT: Dear Support, What are the features included in the Premium plan? Thanks!",product_inquiry
+"Hi, I'm having technical difficulties with settings. Regards.",technical_issue
+My credit card was charged but I don't see the service activated.,billing
+"URGENT: Hi, Mobile app is not syncing with web version. Please help.",technical_issue
+"ASAP - Hey, I appreciate the quick response to my previous issue.",feedback
+URGENT: The refund amount received is less than expected. This is very concerning. Thank you.,refund
+ASAP - How do I reset my password without access to email? I'm frustrated. Please help.,password_reset
+ASAP - I was charged twice for my subscription this month. Can you help? Please resolve quickly. Thanks!,billing
+"Hi, I canceled within the trial period. When will I get refunded? Thank you.",refund
+"URGENT: Hey, I received a suspicious email claiming to be from your company.",security
+ASAP - Was there a security incident? I saw news about your company. Please help.,data_breach
+"Dear Support, The product would be better with dark mode capability. Thank you.",feature_request
+"Priority: Dear Support, The item feature needs improvement. Here's why... Please help.",feedback
+URGENT: My account seems to be locked after multiple login attempts. Please resolve quickly. Please help.,account_access
+"ASAP - Hi, Can I upgrade to express shipping for my pending order? Thanks!",shipping
+"Priority: Hey, Dashboard is not loading any data. This is very concerning. Thanks!",technical_issue
+"ASAP - Hey, The password reset link has expired. Can you send a new one?",password_reset
+Priority: Refund policy says $99.99 days but it's been longer. Please help.,refund
+"URGENT: Hey, Was there a security incident? I saw news about your company. Thanks!",data_breach
+"Hey, There are login attempts from China that aren't me.",security
+"ASAP - Dear Support, I can't update my payment method in the account settings.",payment
+"Hey, I want to cancel the auto-renewal but keep current service. I'm frustrated. Please help.",cancellation
+"ASAP - Hello, I need clarification on the charges on my latest bill.",billing
+"Priority: Hello, I want a refund for my last purchase. Not satisfied with service.",refund
+"URGENT: Hi, The feature feature needs improvement. Here's why... Thanks!",feedback
+"ASAP - Dear Support, Can you verify if my account information has been compromised? This is very concerning. Regards.",security
+What's the difference between Basic and Pro plans? Thank you.,product_inquiry
+"URGENT: Hey, I need to change my shipping address before delivery. Regards.",shipping
+"URGENT: Hi, Getting error code login page repeatedly. Please help.",bug_report
+"Priority: Hi, I forgot my password and need to reset it. I'm frustrated. Thank you.",password_reset
+"URGENT: Hey, I was charged after canceling my subscription. I'm frustrated. Thank you.",billing
+"URGENT: Hi, Is there a plan to add mobile app functionality? Thanks!",feature_request
+"URGENT: Hello, What steps are you taking to protect user data? Regards.",data_breach
+"URGENT: Dear Support, I'd like to suggest a new feature: mobile app. Please help.",feature_request
+"Priority: Hi, Can I upgrade to express shipping for my pending order? This is very concerning.",shipping
+"Priority: Hello, Do you have a referral program? Thanks!",general_question
+"URGENT: Hey, I'm experiencing a glitch with settings functionality. Please help.",bug_report
+"URGENT: Dear Support, Why was I billed $29.99 when my plan is only $99.99? This is very concerning. Thank you.",billing
+"Hi, Can you enable two-factor authentication on my account? Thanks!",security
+"ASAP - Hello, I can't log into my account. It says invalid credentials. Please resolve quickly. Thank you.",account_access
+URGENT: What steps are you taking to protect user data? Thanks!,data_breach
+"URGENT: Hey, I'm having technical difficulties with dashboard. Thank you.",technical_issue
+"Hey, Can you cancel my subscription but not close the account? Please help.",cancellation
+"URGENT: Hi, Could you integrate with 2FA service? Please help.",feature_request
+"ASAP - Hey, I want to review my account's recent activity log. I'm frustrated. Please help.",security
+Reset password link redirects to wrong page. Thank you.,password_reset
+Notification system is sending duplicate alerts. Regards.,bug_report
+"Priority: Hello, What's your data retention policy? Regards.",general_question
+"URGENT: Hey, How much notice is required to cancel my plan? Thanks!",cancellation
+"URGENT: Dear Support, My invoice shows incorrect charges for last month. Regards.",billing
+"ASAP - Hi, Payment is declined but my card is valid and active. Please help.",payment
+"URGENT: Hello, I forgot my password and need to reset it. Thank you.",password_reset
+"Dear Support, Account login page is not loading properly. This is very concerning. Please help.",account_access
+"ASAP - Hi, Data is not saving properly in the export function section. This is very concerning. Regards.",bug_report
+Priority: What steps are you taking to protect user data? Thanks!,data_breach
+ASAP - Can you enable two-factor authentication on my account? Thank you.,security
+"Hi, I can't update my payment method in the account settings. Thank you.",payment
+"Priority: Hi, Error message appears when clicking on login page. Please resolve quickly. Thanks!",bug_report
+"Priority: Hi, I think my account has been hacked. Please help immediately! Thank you.",security
+"URGENT: Dear Support, I forgot my password and need to reset it. This is very concerning. Thank you.",password_reset
+URGENT: I want to cancel the auto-renewal but keep current service. Thanks!,cancellation
+"URGENT: Hey, The website/app keeps crashing randomly. Thanks!",technical_issue
+URGENT: Getting 'server error' message frequently. Please help.,technical_issue
+"URGENT: Dear Support, Export function is generating corrupt files. Thank you.",technical_issue
+URGENT: Error message appears when clicking on dashboard. Regards.,bug_report
+"Priority: Hello, I'm interested in the enterprise version. What's included? Thank you.",product_inquiry
+ASAP - What steps are you taking to protect user data? This is very concerning. Thank you.,data_breach
+"ASAP - Hey, I was charged twice for my subscription this month. Can you help? Thank you.",billing
+Priority: I love the new product update! Great work! I'm frustrated.,feedback
+"Dear Support, I need to change my security questions. Regards.",security
+"Priority: Hey, What happens to my data after cancellation?",cancellation
+"Hi, I want to review my account's recent activity log. Thanks!",security
+"ASAP - Hi, I need a refund for the duplicate charge on my account.",billing
+"Hi, Is there a comparison chart for your different plans? I'm frustrated. Thank you.",product_inquiry
+"Dear Support, I need a refund for the duplicate charge on my account. Please resolve quickly. Regards.",billing
+"Hey, Can you confirm if my data was compromised in the recent breach? Regards.",data_breach
+ASAP - It would be great if you could implement 2FA. Please help.,feature_request
+"Priority: Hi, Is there a comparison chart for your different plans? Thank you.",product_inquiry
+"URGENT: Hello, Export function is generating corrupt files.",technical_issue
+"ASAP - Dear Support, Is there a comparison chart for your different plans? Thank you.",product_inquiry
+"URGENT: Dear Support, The new password I'm trying to set is not being accepted. Thanks!",password_reset
+"Hi, Integration with settings is not working. Please resolve quickly. Please help.",technical_issue
+"Priority: Hey, I found a bug: export function is not working correctly. Thank you.",bug_report
+"Priority: Hi, My username and password aren't being recognized. Please help.",account_access
+URGENT: My invoice shows incorrect charges for last month. I'm frustrated.,billing
+Priority: I'd like to cancel but keep my data for 4 days. This is very concerning. Regards.,cancellation
+ASAP - I need to change my shipping address before delivery. Regards.,shipping
+URGENT: How can I protect myself after this security issue? This is very concerning.,data_breach
+"ASAP - Dear Support, I was charged incorrectly and need an immediate refund. Thanks!",refund
+Can't access account from my mobile device. Thanks!,account_access
+"Hello, My invoice shows incorrect charges for last month. Thank you.",billing
+"Dear Support, Have you had any data breaches recently?",data_breach
+"ASAP - Hey, I requested a refund $29.99 days ago but haven't received it. Thanks!",refund
+"Dear Support, I'm interested in the enterprise version. What's included?",product_inquiry
+"Priority: Dear Support, I need details about the extent of the data breach. Thanks!",data_breach
+"URGENT: Hi, I want to know if my credit card information was exposed. Thanks!",data_breach
+URGENT: Can I cancel and get a pro-rated refund? I'm frustrated. Thank you.,cancellation
+Priority: Fantastic support from your team. Thank you! This is very concerning.,feedback
+I received a suspicious email claiming to be from your company. I'm frustrated. Please help.,security
+"ASAP - Dear Support, Could you integrate with API access service?",feature_request
+"ASAP - Hello, Is there a way to request priority development of dark mode? Please help.",feature_request
+What integrations are available with Pro? Please help.,product_inquiry
+"ASAP - Dear Support, Have you had any data breaches recently?",data_breach
+The product would be better with export to PDF capability. Please help.,feature_request
+"URGENT: Hello, What payment methods do you accept? Thank you.",general_question
+"Hello, I need details about the extent of the data breach. Regards.",data_breach
+ASAP - I think my account has been hacked. Please help immediately! Thank you.,security
+I can't upload files - getting error message. Thanks!,technical_issue
+"URGENT: Dear Support, How can I make my account more secure? Please help.",security
+"Dear Support, Integration with export function is not working. This is very concerning.",technical_issue
+Export function is generating corrupt files. Please resolve quickly. Please help.,technical_issue
+"URGENT: Hello, I need details about the extent of the data breach. I'm frustrated. Thank you.",data_breach
+"URGENT: Hello, Can you help me set up automatic payments? Regards.",payment
+Priority: Login button is not working on the website. Regards.,account_access
+"ASAP - Hi, Getting 'server error' message frequently. This is very concerning. Regards.",technical_issue
+"URGENT: Hi, Unable to complete payment checkout process. This is very concerning. Regards.",payment
+"Dear Support, Where is my package? Tracking number shows no updates. Thanks!",shipping
+"Hello, The package was delivered to the wrong address. I'm frustrated. Thanks!",shipping
+"ASAP - Hi, Can you add mobile app feature to the product? Please help.",feature_request
+"Priority: Dear Support, Do you have a referral program? Please resolve quickly.",general_question
+ASAP - It would be great if you could implement API access. Thanks!,feature_request
+"URGENT: Hello, I can't update my payment method in the account settings. Please resolve quickly. Regards.",payment
+"ASAP - Hey, Can you explain the $49.99 charge on my account? Regards.",billing
+ASAP - I need to change my security questions. Please help.,security
+"Hey, Can I upgrade to express shipping for my pending order? Thanks!",shipping
+"ASAP - Hey, I want to know if my credit card information was exposed.",data_breach
+"ASAP - Hi, I can't log into my account. It says invalid credentials. Regards.",account_access
+"ASAP - Hello, I'm experiencing a glitch with upload feature functionality. Please help.",bug_report
+URGENT: Please add dark mode to the roadmap. Please help.,feature_request
+I'm switching to a competitor. Please cancel my account. Regards.,cancellation
+"Hello, I was charged after canceling my subscription. Please resolve quickly. Thanks!",billing
+"URGENT: Dear Support, Is there a way to request priority development of dark mode? Regards.",feature_request
+Priority: Why was I billed $29.99 when my plan is only $199.99?,billing
+"Hey, The package was delivered to the wrong address. Thanks!",shipping
+"URGENT: Hello, I found a bug: export function is not working correctly. Thank you.",bug_report
+"Priority: Hello, My username and password aren't being recognized. Thank you.",account_access
+"ASAP - Dear Support, How do I reset my password without access to email? I'm frustrated. Thanks!",password_reset
+"ASAP - Hi, I need API access feature for my workflow. When will it be available? Thank you.",feature_request
+URGENT: Do you have a referral program? This is very concerning. Please help.,general_question
+"URGENT: Dear Support, Notification system is sending duplicate alerts. Thanks!",bug_report
+Dashboard is not loading any data. Please help.,technical_issue
+"Hello, Integration with upload feature is not working. Regards.",technical_issue
+"Hi, I'm stuck on the login screen and can't proceed. I'm frustrated. Please help.",account_access
+"ASAP - Hey, Feature export function is broken in the latest update. This is very concerning. Please help.",bug_report
+"Dear Support, Need help changing my password for security reasons. I'm frustrated. Regards.",password_reset
+"URGENT: Hey, My order hasn't arrived yet. It's been 16 days.",shipping
+"ASAP - Hello, Someone is accessing my account from an unknown location. Thank you.",security
+"URGENT: Hi, I'm canceling due to product. Is there anything you can do? Regards.",cancellation
+"URGENT: Dear Support, The login page button doesn't respond when clicked. I'm frustrated. Thank you.",bug_report
+"Hey, The recent changes to item are not user-friendly. Thanks!",feedback
+Do you have a referral program?,general_question
+"URGENT: Dear Support, How do I cancel my account and delete all data? I'm frustrated. Thank you.",cancellation
+"URGENT: Hi, What integrations are available with Pro? Thank you.",product_inquiry
+"Hey, I want to review my account's recent activity log. Regards.",security
+"Hi, I think my account has been hacked. Please help immediately! Thank you.",security
+URGENT: API connection keeps timing out. This is very concerning. Please help.,technical_issue
+"Priority: Hello, Great product but the feature is confusing. Thank you.",feedback
+"URGENT: Hi, Can I cancel and get a pro-rated refund? Thanks!",cancellation
+"Priority: Hey, Feature login page is broken in the latest update. Please help.",bug_report
+Can I get a partial refund for the unused portion? Thank you.,refund
+URGENT: Is there a mobile app version available? Regards.,product_inquiry
+"Hey, I can't reset my password - the link doesn't work. Thanks!",password_reset
+"ASAP - Hello, Can you enable two-factor authentication on my account? Please help.",security
+"URGENT: Hey, My payment went through but service is still suspended.",payment
+"Dear Support, Is there a way to request priority development of 2FA? Regards.",feature_request
+"Dear Support, I'm experiencing a glitch with settings functionality. I'm frustrated. Please help.",bug_report
+Can you enable two-factor authentication on my account?,security
+"Dear Support, I need details about the extent of the data breach. Thanks!",data_breach
+"Priority: Hi, How can I make my account more secure? Please resolve quickly.",security
+"ASAP - Hi, Data is not saving properly in the login page section. Regards.",bug_report
+Priority: Reset password link redirects to wrong page. Thanks!,password_reset
+"ASAP - Hello, I can't reset my password - the link doesn't work. Regards.",password_reset
+"ASAP - Dear Support, My order hasn't arrived yet. It's been 23 days. Please help.",shipping
+"ASAP - Hello, I want to switch from credit card to PayPal payment. Please help.",payment
+"URGENT: Hi, There are login attempts from New York that aren't me. Regards.",security
+"Hello, Login button is not working on the website.",account_access
+"URGENT: Hello, I need to change my shipping address before delivery. Thanks!",shipping
+"URGENT: Dear Support, I'm stuck on the login screen and can't proceed.",account_access
+I need to change my shipping address before delivery. This is very concerning. Regards.,shipping
+"Priority: Hello, Is there a plan to add export to PDF functionality? Regards.",feature_request
+Priority: I'd like to cancel but keep my data for 5 days. Regards.,cancellation
+"Hello, I'd like to cancel but keep my data for 21 days. Please help.",cancellation
+"Priority: Hello, I'm very satisfied with product. Keep it up! Regards.",feedback
+Priority: I want to switch from credit card to PayPal payment. Thanks!,payment
+"Dear Support, Feature dashboard is broken in the latest update. Thank you.",bug_report
+Priority: My package arrived damaged. What should I do? Please help.,shipping
+"ASAP - Hey, Fantastic support from your team. Thank you! Please resolve quickly. Please help.",feedback
+Priority: Can I cancel and get a pro-rated refund? Please resolve quickly. Please help.,cancellation
+"Priority: Hi, Great product but the feature is confusing. Thank you.",feedback
+"Priority: Hey, I'm unable to access my dashboard after logging in. Thank you.",account_access
+"Priority: Dear Support, The export function button doesn't respond when clicked. I'm frustrated. Thanks!",bug_report
+Priority: I appreciate the quick response to my previous issue. I'm frustrated. Thanks!,feedback
+URGENT: I have some suggestions to improve user experience. Thank you.,feedback
+"ASAP - Hey, Can you add 2FA feature to the product? Thanks!",feature_request
+"Priority: Dear Support, I appreciate the quick response to my previous issue. Regards.",feedback
+"Hi, Feature dashboard is broken in the latest update.",bug_report
+"ASAP - Hey, Many users want dark mode - please consider adding it. Please resolve quickly. Thank you.",feature_request
+"URGENT: Dear Support, I'm switching to a competitor. Please cancel my account. Thank you.",cancellation
+"URGENT: Dear Support, Refund policy says $29.99 days but it's been longer. Thanks!",refund
+URGENT: Was my account affected by the security incident? I'm frustrated. Regards.,data_breach
+"Priority: Dear Support, What are the features included in the Basic plan? Thanks!",product_inquiry
+"Hi, I didn't receive the verification code for password reset. Please help.",password_reset
+Is there a plan to add dark mode functionality? Thanks!,feature_request
+"ASAP - Hello, Where is my package? Tracking number shows no updates. Please help.",shipping
+"Hello, Can you tell me more about the Premium product? Please help.",product_inquiry
+"Priority: Hey, The payment gateway is showing an error. This is very concerning.",payment
+"ASAP - Hello, Dashboard is not loading any data. Regards.",technical_issue
+Account login page is not loading properly. This is very concerning. Please help.,account_access
+"Hey, Fantastic support from your team. Thank you! Regards.",feedback
+"Priority: Hi, Feature upload feature is broken in the latest update. Thanks!",bug_report
+"ASAP - Hi, Mobile app is not syncing with web version. Regards.",technical_issue
+"Priority: Dear Support, I want a refund for my last purchase. Not satisfied with service. Please help.",refund
+"URGENT: Hello, Was there a security incident? I saw news about your company. Regards.",data_breach
+Priority: I need 2FA feature for my workflow. When will it be available? Please help.,feature_request
+Priority: My username and password aren't being recognized. Thanks!,account_access
+"Dear Support, I'm switching to a competitor. Please cancel my account. Regards.",cancellation
+"ASAP - Hi, Slow performance when using login page feature.",technical_issue
+"ASAP - Hey, The password reset link has expired. Can you send a new one? Thank you.",password_reset
+"Priority: Hi, The application crashes when I try to dashboard.",bug_report
+"Priority: Hi, Where is my package? Tracking number shows no updates. Please resolve quickly. Thanks!",shipping
+"Hello, The recent changes to item are not user-friendly. This is very concerning.",feedback
+"Hello, Mobile app is not syncing with web version. Thanks!",technical_issue
+"ASAP - Hey, I requested a refund $29.99 days ago but haven't received it. I'm frustrated. Thank you.",refund
+"URGENT: Hello, My account seems to be locked after multiple login attempts. Regards.",account_access
+"URGENT: Hi, How much notice is required to cancel my plan?",cancellation
+"ASAP - Dear Support, I found a bug: login page is not working correctly. Thanks!",bug_report
+"Dear Support, I found a bug: settings is not working correctly. Regards.",bug_report
+ASAP - I can't reset my password - the link doesn't work. I'm frustrated. Please help.,password_reset
+"Hey, Can I get a partial refund for the unused portion?",refund
+"Priority: Hi, I canceled within the trial period. When will I get refunded? Thanks!",refund
+"ASAP - Hey, Account login page is not loading properly.",account_access
+"URGENT: Dear Support, I received a notification about a data breach. Is my information safe?",data_breach
+"Priority: Hello, It would be great if you could implement dark mode. Regards.",feature_request
+"URGENT: Hey, What's the difference between Premium and Premium plans? Thanks!",product_inquiry
+"URGENT: Dear Support, I canceled within the trial period. When will I get refunded? Regards.",refund
+"ASAP - Hey, Can you tell me more about the Enterprise product? Please help.",product_inquiry
+"Hello, The export function button doesn't respond when clicked. Please help.",bug_report
+"ASAP - Dear Support, Was there a security incident? I saw news about your company. Thank you.",data_breach
+"Priority: Dear Support, Fantastic support from your team. Thank you! Thanks!",feedback
+"URGENT: Hi, The service feature needs improvement. Here's why... Please resolve quickly. Thank you.",feedback
+Priority: Getting error code dashboard repeatedly.,bug_report
+URGENT: I'd like to suggest a new feature: 2FA. Regards.,feature_request
+"Hi, I found a bug: export function is not working correctly. I'm frustrated. Regards.",bug_report
+"Priority: Hey, Could you integrate with dark mode service? Regards.",feature_request
+"URGENT: Hey, Can I use the service in multiple countries? Thank you.",general_question
+URGENT: I need details about the extent of the data breach.,data_breach
+"URGENT: Hello, Do you have a referral program? Thank you.",general_question
+URGENT: Need to change my payment card before the next billing cycle. Thank you.,payment
+"Priority: Hello, Login button is not working on the website. Please resolve quickly. Please help.",account_access
+"ASAP - Dear Support, API connection keeps timing out. Regards.",technical_issue
+"URGENT: Hi, How can I make my account more secure? Thank you.",security
+"URGENT: Hello, What are the features included in the Basic plan? Please help.",product_inquiry
+ASAP - Why was I billed $99.99 when my plan is only $29.99? Regards.,billing
+"Priority: Hey, How do I get started with your service?",general_question
+"Dear Support, I received a suspicious email claiming to be from your company. Regards.",security
+"Hi, I found a bug: upload feature is not working correctly. Thank you.",bug_report
+"URGENT: Hey, I have some suggestions to improve user experience. Regards.",feedback
+"URGENT: Dear Support, I'd like to suggest a new feature: mobile app.",feature_request
+"Priority: Hello, Is there a way to request priority development of API access? Please help.",feature_request
+"Priority: Hi, I received a notification about a data breach. Is my information safe?",data_breach
+"ASAP - Hi, I'd like to cancel but keep my data for 28 days. I'm frustrated. Thanks!",cancellation
+"URGENT: Hello, Why does the payment keep getting rejected? Thanks!",payment
+"Hi, How can I contact your sales team? I'm frustrated. Regards.",general_question
+"Priority: Hi, I'm unable to access my dashboard after logging in. Please help.",account_access
+"URGENT: Hello, Can I cancel and get a pro-rated refund? I'm frustrated.",cancellation
+"Priority: Hi, How do I get started with your service? Please help.",general_question
+"URGENT: Hello, I'm having technical difficulties with export function. Thanks!",technical_issue
+"ASAP - Hello, My package arrived damaged. What should I do? Please help.",shipping
+"URGENT: Hi, Do you offer customer support in product? I'm frustrated. Thank you.",general_question
+"Hey, I love the new product update! Great work! Thank you.",feedback
+"ASAP - Hey, Getting 'access denied' error when trying to log in. Thank you.",account_access
+"URGENT: Dear Support, Can I get a partial refund for the unused portion?",refund
+"URGENT: Hey, Many users want export to PDF - please consider adding it.",feature_request
+"ASAP - Hi, Where is my package? Tracking number shows no updates. Thank you.",shipping
+"URGENT: Dear Support, Can I cancel and get a pro-rated refund? Thanks!",cancellation
+"ASAP - Hi, I appreciate the quick response to my previous issue. I'm frustrated. Thanks!",feedback
+"Priority: Hi, Account login page is not loading properly.",account_access
+Can you explain the $49.99 charge on my account? Thank you.,billing
+"Hey, I'm canceling due to item. Is there anything you can do? Regards.",cancellation
+"URGENT: Dear Support, The application crashes when I try to login page. Thank you.",bug_report
+"Priority: Dear Support, The item feature needs improvement. Here's why...",feedback
+"ASAP - Hi, I found a bug: upload feature is not working correctly. Thank you.",bug_report
+"URGENT: Hello, Can I cancel and get a pro-rated refund? Please resolve quickly. Thank you.",cancellation
+"Dear Support, Do you offer training sessions for new users? Regards.",general_question
+"URGENT: Dear Support, Getting 'server error' message frequently. Regards.",technical_issue
+"ASAP - Hi, I'm having technical difficulties with settings. Please resolve quickly. Thank you.",technical_issue
+"URGENT: Dear Support, Why does the payment keep getting rejected? Regards.",payment
+"Priority: Hello, Could you integrate with mobile app service? Please help.",feature_request
+What happens to my data after cancellation? Thank you.,cancellation
+"Priority: Hi, Can I use the service in multiple countries? I'm frustrated. Thank you.",general_question
+"ASAP - Dear Support, Tracking information hasn't updated in 24 days. I'm frustrated. Thank you.",shipping
+"ASAP - Hello, Do you offer educational discounts for students? Regards.",product_inquiry
+Priority: I was charged after canceling my subscription. Please help.,billing
+"Priority: Hey, My credit card was charged but I don't see the service activated. Thank you.",billing
+"ASAP - Hello, I want to cancel my subscription immediately.",cancellation
+ASAP - Is there a way to request priority development of export to PDF? Regards.,feature_request
+"ASAP - Dear Support, I forgot my username. How can I retrieve it? Thanks!",account_access
+"ASAP - Hello, I received a suspicious email claiming to be from your company. Thanks!",security
+"Priority: Hello, My credit card was charged but I don't see the service activated.",billing
+Great product but the feature is confusing. Regards.,feedback
+"URGENT: Hello, I'm stuck on the login screen and can't proceed.",account_access
+"ASAP - Hey, Do you offer educational discounts for students? Thank you.",product_inquiry
+"ASAP - Hi, Can I cancel and get a pro-rated refund? Thanks!",cancellation
+"ASAP - Hey, Refund policy says $199.99 days but it's been longer. Thanks!",refund
+"Priority: Hi, I didn't receive the verification code for password reset.",password_reset
+"URGENT: Hi, My package arrived damaged. What should I do?",shipping
+"ASAP - Hi, Slow performance when using settings feature. Thank you.",technical_issue
+"Hey, I want a refund for my last purchase. Not satisfied with service. Thank you.",refund
+"Hello, What are your business hours for support? Please resolve quickly. Thanks!",general_question
+"URGENT: Dear Support, Does the product support Enterprise functionality? Regards.",product_inquiry
+"Priority: Hi, I think my account has been hacked. Please help immediately! Thank you.",security
+"URGENT: Hello, The billing amount doesn't match what was quoted. Please help.",billing
+"URGENT: Hi, What integrations are available with Basic? Thank you.",product_inquiry
+Feature dashboard is broken in the latest update. This is very concerning. Regards.,bug_report
+Need to change my payment card before the next billing cycle. Regards.,payment
+"ASAP - Hello, Have you had any data breaches recently? Regards.",data_breach
+"Priority: Hey, Does the product support Basic functionality? I'm frustrated. Please help.",product_inquiry
+Priority: Is there a plan to add API access functionality? Please help.,feature_request
+"Priority: Hey, What steps are you taking to protect user data? Regards.",data_breach
+"URGENT: Dear Support, My credit card was charged but I don't see the service activated. Thanks!",billing
+"ASAP - Dear Support, Is there a way to request priority development of 2FA? Regards.",feature_request
+ASAP - Why was I billed $99.99 when my plan is only $29.99?,billing
+I need to change my security questions. Thank you.,security
+Priority: I need clarification on the charges on my latest bill.,billing
+"Hey, What are the features included in the Basic plan?",product_inquiry
+"ASAP - Dear Support, I was charged incorrectly and need an immediate refund.",refund
+"Hey, I need to change my security questions. Please help.",security
+"Hey, Can you cancel my subscription but not close the account? Regards.",cancellation
+ASAP - I'm unable to access my dashboard after logging in. Please help.,account_access
+"Hello, I'm switching to a competitor. Please cancel my account.",cancellation
+I was charged twice for my subscription this month. Can you help? This is very concerning. Thanks!,billing
+"Priority: Hey, The recent changes to service are not user-friendly. This is very concerning.",feedback
+"URGENT: Dear Support, I canceled within the trial period. When will I get refunded?",refund
+"Priority: Hey, Can I cancel and get a pro-rated refund? Thank you.",cancellation
+"URGENT: Hello, I'm having technical difficulties with export function. Thank you.",technical_issue
+"ASAP - Dear Support, Getting 'server error' message frequently. Thank you.",technical_issue
+"Dear Support, How do I reset my password without access to email? Regards.",password_reset
+"URGENT: Hey, API connection keeps timing out. Please resolve quickly. Thank you.",technical_issue
+"Priority: Hey, Can't access account from my mobile device. Please help.",account_access
+"Priority: Hey, I'm switching to a competitor. Please cancel my account. This is very concerning. Thank you.",cancellation
+"Priority: Hi, I need to change my shipping address before delivery.",shipping
+"ASAP - Dear Support, Can you expedite my shipping? I need it urgently. Thank you.",shipping
+"Priority: Dear Support, Was my account affected by the security incident? Regards.",data_breach
+"Priority: Hey, Many users want API access - please consider adding it. This is very concerning. Please help.",feature_request
+"Priority: Dear Support, Fantastic support from your team. Thank you! I'm frustrated.",feedback
+"ASAP - Hey, I didn't receive the verification code for password reset.",password_reset
+"Priority: Hi, Getting 'access denied' error when trying to log in. Thanks!",account_access
+I think my account has been hacked. Please help immediately!,security
+"Priority: Hi, Is there documentation or user guides available? Regards.",general_question
+"URGENT: Hey, I want to cancel the auto-renewal but keep current service. Thanks!",cancellation
+"Priority: Hello, The package was delivered to the wrong address. Thank you.",shipping
+"ASAP - Hey, I'm having technical difficulties with settings. Regards.",technical_issue
+"URGENT: Hello, Can you tell me more about the Enterprise product? Thanks!",product_inquiry
+"ASAP - Hi, Can you add 2FA feature to the product?",feature_request
+"URGENT: Dear Support, What happens to my data after cancellation? Thanks!",cancellation
+"Hello, The payment gateway is showing an error. Thanks!",payment
+"Dear Support, Is there documentation or user guides available? Please help.",general_question
+URGENT: The refund amount received is less than expected. Regards.,refund
+"Priority: Dear Support, Can you explain the $49.99 charge on my account? Regards.",billing
+"Priority: Hi, I want to know if my credit card information was exposed. Regards.",data_breach
+"Hi, How can I protect myself after this security issue?",data_breach
+"ASAP - Dear Support, Is there documentation or user guides available? Thanks!",general_question
+Priority: Need to change my payment card before the next billing cycle. Please help.,payment
+URGENT: Getting 'access denied' error when trying to log in. Please help.,account_access
+URGENT: Can you explain the $29.99 charge on my account?,billing
+"ASAP - Hello, I'd like to cancel but keep my data for 16 days. Regards.",cancellation
+"Hi, Can I try the product before purchasing? Please help.",product_inquiry
+"URGENT: Hello, I need to change my shipping address before delivery. Thanks!",shipping
+"ASAP - Hi, The delivery was marked as completed but I didn't receive it.",shipping
+"Hello, I was charged incorrectly and need an immediate refund.",refund
+"ASAP - Hi, Need to change my payment card before the next billing cycle. Thanks!",payment
+Priority: Refund policy says $29.99 days but it's been longer. Please help.,refund
+"ASAP - Dear Support, Fantastic support from your team. Thank you! Regards.",feedback
+"ASAP - Dear Support, How do I get started with your service? Thank you.",general_question
+"Hey, Can I get a full refund? The product doesn't meet expectations. Thanks!",refund
+"URGENT: Hi, Can you cancel my subscription but not close the account? This is very concerning. Regards.",cancellation
+"ASAP - Hey, I'm unable to access my dashboard after logging in. Thank you.",account_access
+"ASAP - Hey, My credit card was charged but I don't see the service activated. This is very concerning.",billing
+"ASAP - Hello, I didn't receive the verification code for password reset. Please help.",password_reset
+"Priority: Hello, Notification system is sending duplicate alerts.",bug_report
+"ASAP - Hello, I requested a refund $49.99 days ago but haven't received it. Thank you.",refund
+The new password I'm trying to set is not being accepted. Please help.,password_reset
+"URGENT: Hi, I think my account has been hacked. Please help immediately! Thanks!",security
+"URGENT: Dear Support, Please add export to PDF to the roadmap. Regards.",feature_request
+"Priority: Hey, How can I protect myself after this security issue? Thanks!",data_breach
+"URGENT: Hey, Error message appears when clicking on login page. Please help.",bug_report
+"Priority: Dear Support, Many users want API access - please consider adding it.",feature_request
+"URGENT: Hi, Can you tell me more about the Premium product? This is very concerning.",product_inquiry
+"Priority: Hi, I received a notification about a data breach. Is my information safe? Thank you.",data_breach
+ASAP - Is there a comparison chart for your different plans? Thanks!,product_inquiry
+"URGENT: Hi, It would be great if you could implement export to PDF. Thank you.",feature_request
+"Priority: Dear Support, I can't log into my account. It says invalid credentials. Thanks!",account_access
+"ASAP - Hello, What are your business hours for support? I'm frustrated.",general_question
+"Hey, I'm very satisfied with service. Keep it up! I'm frustrated.",feedback
+"Hi, What's your data retention policy? I'm frustrated. Regards.",general_question
+"URGENT: Hey, Getting 'server error' message frequently. I'm frustrated. Thanks!",technical_issue
+"Priority: Dear Support, There are login attempts from Russia that aren't me. I'm frustrated. Thanks!",security
+"Priority: Hey, I want to cancel my subscription immediately. Thank you.",cancellation
+"URGENT: Hey, I'm having technical difficulties with login page. Thank you.",technical_issue
+"Hi, I'm interested in the enterprise version. What's included? Thanks!",product_inquiry
+"URGENT: Hello, Mobile app is not syncing with web version. Thank you.",technical_issue
+"URGENT: Hey, Can I try the product before purchasing? Thank you.",product_inquiry
+ASAP - My credit card was charged but I don't see the service activated.,billing
+"Hi, Is there a mobile app version available? Regards.",product_inquiry
+"Dear Support, Do you have a referral program?",general_question
+"Priority: Hello, Many users want export to PDF - please consider adding it. Regards.",feature_request
+"URGENT: Hi, Can you cancel my subscription but not close the account? Regards.",cancellation
+Account login page is not loading properly. This is very concerning. Thank you.,account_access
+URGENT: My credit card was charged but I don't see the service activated. This is very concerning. Thank you.,billing
+"Dear Support, Password reset page is showing an error message. Please help.",password_reset
+"Hi, Can I upgrade to express shipping for my pending order? Thanks!",shipping
+"Priority: Hey, There are login attempts from Russia that aren't me. Regards.",security
+"Priority: Dear Support, I forgot my password and need to reset it. Please help.",password_reset
+"Hi, Have you had any data breaches recently? Regards.",data_breach
+"ASAP - Hello, How can I make my account more secure? Please resolve quickly. Thank you.",security
+ASAP - I want a refund for my last purchase. Not satisfied with service.,refund
+"ASAP - Hi, Is there a way to request priority development of 2FA? Please help.",feature_request
+"Priority: Hello, I received the wrong item in my shipment. Regards.",shipping
+"Priority: Hello, Is there a comparison chart for your different plans? Thanks!",product_inquiry
+"Priority: Hello, I want a refund for my last purchase. Not satisfied with service. Please resolve quickly. Thank you.",refund
+"ASAP - Hello, I'm switching to a competitor. Please cancel my account. This is very concerning.",cancellation
+"URGENT: Hey, I forgot my password and need to reset it. Please help.",password_reset
+"Priority: Hey, I can't upload files - getting error message. Regards.",technical_issue
+"ASAP - Hi, The payment gateway is showing an error. Please resolve quickly. Regards.",payment
+"Hey, I'm having technical difficulties with login page. I'm frustrated. Please help.",technical_issue
+"Hey, The item feature needs improvement. Here's why... Regards.",feedback
+"Hello, Why does the payment keep getting rejected? Regards.",payment
+"URGENT: Dear Support, Can I get a full refund? The product doesn't meet expectations. Thanks!",refund
+"URGENT: Hey, The payment gateway is showing an error. Please help.",payment
+"Hi, The package was delivered to the wrong address. Regards.",shipping
+"URGENT: Hi, Need to know the status of my refund request #$199.99. Thank you.",refund
+"Priority: Dear Support, I'm unable to access my dashboard after logging in. Regards.",account_access
+Priority: Do you offer educational discounts for students? Regards.,product_inquiry
+I can't update my payment method in the account settings. This is very concerning. Regards.,payment
+"ASAP - Hello, I found a bug: login page is not working correctly. I'm frustrated.",bug_report
+"Priority: Hi, I need a refund for the duplicate charge on my account. Please help.",billing
+"Hey, Export function is generating corrupt files. I'm frustrated. Regards.",technical_issue
+"URGENT: Dear Support, I can't update my payment method in the account settings. I'm frustrated. Thank you.",payment
+"Priority: Hello, Need to change my payment card before the next billing cycle. I'm frustrated.",payment
+"ASAP - Hi, I didn't receive the verification code for password reset. Please help.",password_reset
+"Priority: Hey, Great product but the feature is confusing. Regards.",feedback
+"URGENT: Hey, My package arrived damaged. What should I do? Thank you.",shipping
+"URGENT: Hello, I can't update my payment method in the account settings. Please help.",payment
